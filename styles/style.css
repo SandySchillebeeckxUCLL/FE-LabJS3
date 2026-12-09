@@ -1,0 +1,72 @@
+:root {
+    --background-color-primary:darkblue;
+    --accent-color:white;
+    --primary-color:gray;
+    --header-color:purple;
+}
+
+*{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header  {
+  text-align:center;
+  img {
+    width:35rem;
+  }
+}
+
+nav {
+    width:100%;
+    ul {
+        display:flex;
+        justify-content: space-evenly;
+        padding-left: 0;
+
+        li{
+          display:inline-block;
+          width:50%;
+          list-style: none;
+          background-color: var(--background-color-primary);
+          padding:1rem;
+          text-align:center;
+
+          a{           
+            color:var(--accent-color);         
+            text-decoration: none;
+          }
+         
+        }
+
+        li.actual {
+          background-color:var(--primary-color)
+        }
+    }
+}
+
+main {
+  padding:2rem;
+  padding-top:1rem;
+  
+  h1,h2{
+    color:var(--header-color);
+  }
+}
+
+
+footer {
+    color:var(--accent-color);
+    background-color: var(--background-color-primary);
+    text-align:center;
+    padding:1rem;
+}
+
+
+th , td{
+  text-align:left;
+  width:15rem;
+}
+
+button {
+  padding:1rem;
+}

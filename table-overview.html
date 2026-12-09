@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link type="text/css" rel="stylesheet" href="styles/style.css">
+    <script type="text/javascript" src="js/dom.js" defer></script>
+    <script type="text/javascript" src="js/table-overview.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <!-- Place a logo image here-->
+        <img src="images/gameroom.jpg" alt="Logo image of games" class="logo" />
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="statistics.html">Statistics</a>
+                </li>
+                <li class="actual">
+                    <a href="table-overview.html">Table Overview</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <h2>My Games</h2>
+        <p>
+            <button id="favButton" type="submit">Show my favorite games</button>
+            <button id="allButton" type="submit">Show all games</button>
+        </p>
+        <p>
+            <label for="rating-input">Show games with a rating higher than:</label>
+            <input type="number" id="rating-input">
+        </p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Type</th>
+                    <th>Rating</th>
+                </tr>
+            </thead>
+            <tbody id="my-games-table-body"></tbody>
+        </table>
+       
+    </main>
+    <footer>Sandy Schillebeeckx: Front-end - 2026-2027</footer>
+</body>
+
+</html>
